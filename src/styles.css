@@ -147,7 +147,6 @@ textarea.in { min-height: 84px; resize: vertical; }
 .sitefoot { max-width: 1240px; margin: 28px auto 0; padding-top: 14px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; }
 .sitefoot a { color: var(--muted); }
 .qt.sub2 { margin-top: 14px; font-size: 14px; }
-.beta { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: var(--soft); color: var(--accent); border: 1px solid var(--accent); font: 700 11px/1.5 var(--f-body); letter-spacing: 0.08em; vertical-align: middle; }
 
 header.top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
 .top-text { min-width: 0; }

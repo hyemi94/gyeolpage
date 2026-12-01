@@ -109,7 +109,7 @@ export default function App() {
       <div className="wrap">
         <header className="top">
           <div className="top-text">
-            <h1><Logo className="logo" /><span className="brand">{ko.title}</span><span className="beta" title="베타 버전이에요. 질문과 화면이 계속 바뀔 수 있어요.">BETA</span></h1>
+            <h1><Logo className="logo" /><span className="brand">{ko.title}</span></h1>
             <p className="intro">{ko.intro.map((line) => <span key={line}>{line}</span>)}</p>
           </div>
           <div className="hero-art" aria-hidden="true">
