@@ -8,7 +8,7 @@ export default function AdSlot() {
   const on = Boolean(ADSENSE_CLIENT && ADSENSE_SLOT);
   useEffect(() => {
     if (!on) return;
-    if (!loaded) {
+    if (!loaded && !document.querySelector('script[src*="adsbygoogle.js"]')) {
       loaded = true;
       const s = document.createElement('script');
       s.async = true; s.crossOrigin = 'anonymous';
