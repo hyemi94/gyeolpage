@@ -158,7 +158,7 @@ export default function App() {
           </aside>
         </div>
         {!import.meta.env.VITE_EMBED && <footer className="sitefoot">
-          <a href="./guide/">가이드</a><a href="./about.html">소개</a><a href="./privacy.html">개인정보처리방침</a>
+          <a href="./guide/">가이드</a><a href="./about.html">소개</a><a href="./privacy.html">개인정보처리방침</a><a href="mailto:gyeolpage2026@gmail.com">문의</a>
         </footer>}
       </div>
       <div className="toast" role="status" aria-live="polite" hidden={!toast}>{toast}</div>
