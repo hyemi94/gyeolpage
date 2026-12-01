@@ -61,7 +61,7 @@ src/
 ## 광고(AdSense)와 안내 페이지
 
 - `public/` 안의 `guide/`(가이드 글 3개와 목록), `about.html`, `privacy.html`은 자바스크립트 없이 읽히는 일반 HTML이라 검색·광고 심사에서 내용이 보여요. 파일을 직접 고치면 됩니다.
-- **연락 이메일과 시행일**은 `about.html`과 `privacy.html`에 들어 있어요. 이메일을 바꿀 때는 두 파일에서 `hyemi94@naver.com`을 찾아 바꾸세요. 광고를 달 거라면 개인정보처리방침의 광고 항목도 실제 상황에 맞는지 확인하세요.
+- **연락 이메일과 시행일**은 `about.html`과 `privacy.html`에 들어 있어요. 이메일을 바꿀 때는 두 파일에서 `gyeolpage2026@gmail.com`을 찾아 바꾸세요. 광고를 달 거라면 개인정보처리방침의 광고 항목도 실제 상황에 맞는지 확인하세요.
 - 광고 자리는 `src/config.js`의 `ADSENSE_CLIENT`, `ADSENSE_SLOT`을 채우면 카드 미리보기 아래에 켜져요. 비워 두면 광고 코드가 로드되지 않아요.
 - AdSense 사이트 등록·심사는 Google 계정에서 직접 진행하고, 승인 뒤 `public/ads.txt`에 Google이 안내하는 한 줄을 넣으세요.
 
